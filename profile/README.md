@@ -18,4 +18,4 @@ A light, line-based differential TUI engine for Go — built for streaming AI ag
 
 ---
 
-**Also here:** [llm-gateway](https://github.com/genai-io/llm-gateway) · [personas](https://github.com/genai-io/personas) · [ml-researcher](https://github.com/genai-io/ml-researcher) · [awesome-agent-evals](https://github.com/genai-io/awesome-agent-evals)
+**Also here:** [llm-gateway](https://github.com/genai-io/llm-gateway) · [awesome-agent-evals](https://github.com/genai-io/awesome-agent-evals)
