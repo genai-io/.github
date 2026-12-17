@@ -1,3 +1,10 @@
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.svg">
+    <img src="./logo-light.svg" alt="GenAI Lab" width="52">
+  </picture>
+</p>
+
 # GenAI Lab
 
 **Open agent infrastructure, written in Go.**
