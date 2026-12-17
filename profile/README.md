@@ -12,7 +12,7 @@ One typed Go API across Anthropic, OpenAI, and Gemini, and the quiet, composable
 
 ### [tui-go](https://github.com/genai-io/tui-go) — Terminal UI Engine
 
-A light, line-based differential TUI engine for Go — built for AI agents that stream without flicker, fullscreen or inline.
+A light, line-based differential TUI engine for Go — built for streaming AI agents, smooth from the first token to the last.
 
 [Go Reference](https://pkg.go.dev/github.com/genai-io/tui-go) · [README](https://github.com/genai-io/tui-go#readme)
 
