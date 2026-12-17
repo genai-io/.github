@@ -2,8 +2,9 @@
 
 **Open agent infrastructure, written in Go.**
 
-Two projects: **San**, a terminal agent runtime you can open all the way down,
-and **sdk-go**, the LLM and agent SDK beneath it.
+Three projects: **San**, a terminal agent runtime you can open all the way down;
+**sdk-go**, the LLM and agent SDK beneath it; and **tui-go**, the terminal UI
+engine that renders it.
 
 ---
 
@@ -38,6 +39,21 @@ go get github.com/genai-io/sdk-go
 ```
 
 [Go reference](https://pkg.go.dev/github.com/genai-io/sdk-go) · [README](https://github.com/genai-io/sdk-go#readme) · [中文文档](https://github.com/genai-io/sdk-go/blob/main/README.zh-CN.md)
+
+## ▣ [tui-go](https://github.com/genai-io/tui-go) — the TUI engine that renders it
+
+A fast, lightweight, line-based differential TUI engine for Go — built for
+streaming AI agent CLIs and powering San's interactive terminal UI.
+
+- **O(viewport) streaming** — Virtualized `List` with O(1) dirty tracking streams 50,000-line transcripts at ~14 µs/frame, flushing only changed rows in a single DEC 2026 synchronized update.
+- **Composable layout, dual modes** — Build layouts from `Box`, `VStack`/`HStack`, `Scroll`, and `List`, and switch live between `ModeFullscreen` (alternate screen, mouse selection, search) and `ModeInline`.
+- **Agent CLI ready** — Streaming Markdown, multi-line `Editor` with IME cursor, overlays, Kitty/iTerm2 inline images, adaptive dark/light themes, and `term.Headless` testing.
+
+```bash
+go get github.com/genai-io/tui-go
+```
+
+[Go reference](https://pkg.go.dev/github.com/genai-io/tui-go) · [README](https://github.com/genai-io/tui-go#readme)
 
 ---
 
