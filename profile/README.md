@@ -1,11 +1,9 @@
-# GenAI Lab
+# genai-io
 
-**Open-source AI agent infrastructure in Go.**
+**Open infrastructure for AI agents.**
 
-We build a modular, low-overhead Go stack for terminal AI agents — spanning the
-interactive runtime, the multi-provider LLM and agent loop SDK, and the
-differential terminal UI engine. Every layer is small, inspectable, and designed
-to work standalone or together.
+Native speed, lean context, and transparent primitives — written in Go. Every
+layer is small, inspectable, and designed to work standalone or together.
 
 ---
 
