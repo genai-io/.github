@@ -2,13 +2,13 @@
 
 Minimal overhead, maximum agent — lean context, native speed, and open all the way down in a single Go binary.
 
-[Website](https://genai-io.github.io/san/) · [Docs](https://github.com/genai-io/san/blob/main/docs/index.md) · [简体中文](https://github.com/genai-io/san/blob/main/README.zh.md)
+[Website](https://genai-io.github.io/san/) · [Docs](https://github.com/genai-io/san/blob/main/docs/index.md)
 
 ### [sdk-go](https://github.com/genai-io/sdk-go) — LLM & Agent SDK
 
 One typed Go API across Anthropic, OpenAI, and Gemini, and the quiet, composable agent loop around it.
 
-[Go Reference](https://pkg.go.dev/github.com/genai-io/sdk-go) · [简体中文](https://github.com/genai-io/sdk-go/blob/main/README.zh-CN.md)
+[Go Reference](https://pkg.go.dev/github.com/genai-io/sdk-go)
 
 ### [tui-go](https://github.com/genai-io/tui-go) — Terminal UI Engine
 
