@@ -16,6 +16,12 @@ A light, line-based differential TUI engine for Go — built for streaming AI ag
 
 [Go Reference](https://pkg.go.dev/github.com/genai-io/tui-go)
 
+### [san-desktop](https://github.com/genai-io/san-desktop) — Native Desktop App
+
+A quiet, native home for San — Ghostty terminal speed wrapped in a clean desktop window, ready out of the box on macOS, Windows, and Linux.
+
+[Downloads](https://github.com/genai-io/san-desktop/releases/latest)
+
 ---
 
 **Also here:** [llm-gateway](https://github.com/genai-io/llm-gateway) · [awesome-agent-evals](https://github.com/genai-io/awesome-agent-evals)
