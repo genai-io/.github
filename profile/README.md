@@ -18,7 +18,7 @@ A light, line-based differential TUI engine for Go — built for streaming AI ag
 
 ### [san-desktop](https://github.com/genai-io/san-desktop) — Native Desktop App
 
-A quiet, native home for San — Ghostty terminal speed wrapped in a clean desktop window, ready out of the box on macOS, Windows, and Linux.
+A quiet, native home for San — built on Ghostty, ready out of the box on macOS, Windows, and Linux.
 
 [Downloads](https://github.com/genai-io/san-desktop/releases/latest)
 
