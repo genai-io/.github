@@ -1,9 +1,11 @@
-Open infrastructure for AI agents in Go — one terminal runtime and the reusable primitives underneath it.
+Open infrastructure for AI agents — one terminal runtime, its reusable Go primitives, and a desktop companion.
 
 ```text
-san            Terminal agent runtime (the flagship CLI)
-├── sdk-go     Typed LLM API (six protocols) & composable agent loop
-└── tui-go     Line-based differential TUI engine for streaming agents
+san             Terminal agent runtime (the flagship CLI)
+├── sdk-go      Typed LLM API (six protocols) & composable agent loop
+└── tui-go      Line-based differential TUI engine for streaming agents
+
+san-desktop     Optional desktop companion for San (built on Ghostty)
 ```
 
 ### [san](https://github.com/genai-io/san) — Terminal Agent Runtime
@@ -28,6 +30,12 @@ A lightweight, line-based differential TUI engine for Go, built for streaming AI
 
 [Go Reference](https://pkg.go.dev/github.com/genai-io/tui-go)
 
+### [san-desktop](https://github.com/genai-io/san-desktop) — Desktop Companion
+
+An optional desktop app for San built on Ghostty — ready out of the box on macOS, Windows, and Linux for anyone who prefers a dedicated window over their system terminal.
+
+[Downloads](https://github.com/genai-io/san-desktop/releases/latest)
+
 ---
 
-**Companions & ecosystem:** [san-desktop](https://github.com/genai-io/san-desktop) *(desktop app built on Ghostty)* · [llm-gateway](https://github.com/genai-io/llm-gateway) *(multi-provider proxy)* · [awesome-agent-evals](https://github.com/genai-io/awesome-agent-evals) · All core repos Apache 2.0.
+**Also here:** [llm-gateway](https://github.com/genai-io/llm-gateway) *(multi-provider proxy)* · [awesome-agent-evals](https://github.com/genai-io/awesome-agent-evals) · Core repos Apache 2.0.
